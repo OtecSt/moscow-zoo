@@ -3,7 +3,6 @@
 from __future__ import annotations
 
 import logging
-from pathlib import Path
 
 from aiogram import F, Router
 from aiogram.filters import Command, CommandStart
